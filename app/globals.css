@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #0B4F6C;
+  --primary-light: #1A7FA8;
+  --accent: #00C896;
+  --surface: #F4F7FA;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #fff;
+  color: #0F172A;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Sora', sans-serif;
+}
