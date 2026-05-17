@@ -1,12 +1,6 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Shield, Heart, Users, ArrowRight, CheckCircle, Building2, ShieldCheck, Activity, TrendingUp, Lock } from "lucide-react";
-
-const stats = [
-  { num: "1,284", label: "Beneficiaries funded" },
-  { num: "TSh 48M", label: "Total donated" },
-  { num: "47", label: "In queue today" },
-  { num: "100%", label: "Goes to providers" },
-];
 
 const steps = [
   { icon: Shield, title: "Verify with NIDA", desc: "Enter your national ID number. We automatically fetch your identity and confirm you belong to an eligible group.", step: "01" },
@@ -30,44 +24,46 @@ export default function HomePage() {
           style={{ backgroundImage: "radial-gradient(circle at 20% 80%, #00C896 0%, transparent 50%), radial-gradient(circle at 80% 20%, #1A7FA8 0%, transparent 50%)" }} />
 
         <div className="relative max-w-6xl mx-auto px-6 py-24 md:py-24">
-          <div className="max-w-3xl">
+          <div className="grid gap-12 lg:grid-cols-[1.2fr_0.8fr] items-center">
+            <div className="max-w-3xl">
+              <h1 className="text-4xl md:text-6xl font-bold text-white leading-tight mb-6">
+                Community<br />
+                <span style={{ color: "#00C896" }}>Health Insurance,</span><br />
+                funding Platform
+              </h1>
+              <p className="text-lg text-slate-300 mb-10 max-w-xl leading-relaxed">
+                BimaLink connects uninsured Tanzanians from eligible groups with community donors.
+                Funds go directly to insurance providers, no middlemen, no cash handling.
+              </p>
+              <div className="flex flex-wrap gap-4">
+                <Link href="/signup"
+                  className="inline-flex items-center gap-2 px-8 py-4 rounded-xl font-semibold text-base transition-all hover:opacity-90 hover:-translate-y-0.5"
+                  style={{ background: "#00C896", color: "#013220" }}>
+                  Apply for BIMA support <ArrowRight size={18} />
+                </Link>
+                <Link href="/donate/choose"
+                  className="inline-flex items-center gap-2 px-8 py-4 rounded-xl font-semibold text-base border-2 text-white transition-all hover:bg-white hover:text-slate-900"
+                  style={{ borderColor: "rgba(255,255,255,0.4)" }}>
+                  <Heart size={18} /> Donate now
+                </Link>
+              </div>
+            </div>
 
-            <h1 className="text-4xl md:text-6xl font-bold text-white leading-tight mb-6">
-              Community<br />
-              <span style={{ color: "#00C896" }}>Health Insurance,</span><br />
-              funding Platform
-            </h1>
-            <p className="text-lg text-slate-300 mb-10 max-w-xl leading-relaxed">
-              BimaLink connects uninsured Tanzanians from eligible groups with community donors.
-              Funds go directly to insurance providers, no middlemen, no cash handling.
-            </p>
-            <div className="flex flex-wrap gap-4">
-              <Link href="/signup"
-                className="inline-flex items-center gap-2 px-8 py-4 rounded-xl font-semibold text-base transition-all hover:opacity-90 hover:-translate-y-0.5"
-                style={{ background: "#00C896", color: "#013220" }}>
-                Apply for BIMA support <ArrowRight size={18} />
-              </Link>
-              <Link href="/donate/choose"
-                className="inline-flex items-center gap-2 px-8 py-4 rounded-xl font-semibold text-base border-2 text-white transition-all hover:bg-white hover:text-slate-900"
-                style={{ borderColor: "rgba(255,255,255,0.4)" }}>
-                <Heart size={18} /> Donate now
-              </Link>
+            <div className="relative overflow-hidden rounded-[2rem] shadow-2xl">
+              <Image
+                src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80"
+                alt="Community members supporting each other through health insurance"
+                width={720}
+                height={620}
+                className="object-cover w-full h-full"
+                priority
+                unoptimized
+              />
             </div>
           </div>
         </div>
       </section>
 
-      {/* ── STATS ────────────────────────────────────────────── */}
-      {/* <section className="border-b border-slate-100" style={{ background: "#F8FAFC" }}>
-        <div className="max-w-6xl mx-auto px-6 py-12 grid grid-cols-2 md:grid-cols-4 gap-8">
-          {stats.map(({ num, label }) => (
-            <div key={label} className="text-center">
-              <p className="text-3xl md:text-4xl font-bold mb-1" style={{ fontFamily: "Sora,sans-serif", color: "#0B4F6C" }}>{num}</p>
-              <p className="text-sm text-slate-500">{label}</p>
-            </div>
-          ))}
-        </div>
-      </section> */}
 
       {/* ── HOW IT WORKS ─────────────────────────────────────── */}
       <section className="max-w-6xl mx-auto px-6 py-20">
@@ -158,7 +154,19 @@ export default function HomePage() {
 
       {/* ── PROVIDERS ─────────────────────────────────────────── */}
       <section className="max-w-6xl mx-auto px-6 py-20">
-        <div className="text-center mb-12">
+
+          <div className="mb-12 overflow-hidden rounded-3xl shadow-lg">
+            <Image
+              src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80"
+              alt="Diverse group working together for community healthcare"
+              width={1200}
+              height={500}
+              className="object-cover w-full h-full"
+              unoptimized
+            />
+          </div>
+          
+        {/* <div className="text-center mb-12">
           <p className="text-sm font-semibold uppercase tracking-widest mb-3" style={{ color: "#00C896" }}>Our partners</p>
           <h2 className="text-3xl font-bold text-slate-900">Insurance providers</h2>
           <p className="text-slate-500 mt-3">Funds are disbursed directly to these verified providers</p>
@@ -175,7 +183,7 @@ export default function HomePage() {
               </div>
             </div>
           ))}
-        </div>
+        </div> */}
       </section>
 
       {/* ── CTA BANNER ───────────────────────────────────────── */}

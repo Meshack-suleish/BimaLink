@@ -134,12 +134,12 @@ export default function Navbar() {
               </button>
             ) : (
               <>
+                <Link href="/signup" onClick={() => setOpen(false)}
+                  className="flex-1 text-center text-sm font-semibold px-4 py-2 rounded-lg border-2"
+                  style={{ borderColor: "#0B4F6C", color: "#0B4F6C" }}>Apply</Link>
                 <Link href="/login" onClick={() => setOpen(false)}
                   className="flex-1 text-center text-sm font-semibold px-4 py-2 rounded-lg border-2"
                   style={{ borderColor: "#0B4F6C", color: "#0B4F6C" }}>Login</Link>
-                <Link href="/signup" onClick={() => setOpen(false)}
-                  className="flex-1 text-center text-sm font-semibold px-4 py-2 rounded-lg border-2"
-                  style={{ borderColor: "#0B4F6C", color: "#0B4F6C" }}>Sign up</Link>
                 <Link href={donateHref} onClick={() => setOpen(false)}
                   className="flex-1 text-center text-sm font-semibold px-4 py-2 rounded-lg"
                   style={{ background: "#00C896", color: "#013220" }}>Donate</Link>

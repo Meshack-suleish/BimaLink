@@ -5,7 +5,7 @@ import ConditionalNavbar from "@/components/ConditionalNavbar";
 import ConditionalFooter from "@/components/ConditionalFooter";
 
 export const metadata: Metadata = {
-  title: "BimaLink — Community Health Insurance",
+  title: "BimaLink - Health Insurance Funding",
   description: "A community platform funding health insurance for vulnerable groups in Tanzania",
 };
 

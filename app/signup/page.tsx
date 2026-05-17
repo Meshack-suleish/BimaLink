@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
+import Image from "next/image";
 import { Shield, Eye, EyeOff, CheckCircle, AlertCircle, Phone, User, Lock } from "lucide-react";
 import { useAuth } from "@/context/AuthContext";
 
@@ -131,50 +132,40 @@ export default function SignupPage() {
     <div className="min-h-screen flex" style={{ background: "#F4F7FA" }}>
 
       {/* Left panel — branding */}
-      <div className="hidden lg:flex flex-col justify-between w-2/5 p-12 text-white"
+      <div className="hidden lg:flex flex-col justify-between w-2/5 p-12 text-white relative overflow-hidden"
         style={{ background: "linear-gradient(160deg,#0B4F6C 0%,#084060 50%,#065F46 100%)" }}>
+        <Image
+          src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80"
+          alt="Secure healthcare access"
+          fill
+          className="absolute inset-0 object-cover opacity-20"
+          unoptimized
+        />
+        <div className="relative z-10 text-center">
 
-
-        <div>
+          <div>
           <h2 className="text-3xl font-bold mb-4 leading-tight" style={{ fontFamily: "Sora,sans-serif" }}>
             Your health coverage<br />starts here
           </h2>
           <p className="text-sm leading-relaxed mb-10" style={{ color: "rgba(255,255,255,0.75)" }}>
             Create an account to apply for community-funded health insurance. Verified through NIDA, funded by fellow citizens.
           </p>
-
-          <div className="flex flex-col gap-4">
-            {[
-              { icon: Shield, title: "NIDA-verified identity", desc: "Your identity is confirmed via the national database" },
-              { icon: CheckCircle, title: "No paperwork needed", desc: "Everything is done digitally — fast and secure" },
-              { icon: Phone, title: "SMS notifications", desc: "Get updates on your application status via SMS" },
-            ].map(({ icon: Icon, title, desc }) => (
-              <div key={title} className="flex gap-3 items-start">
-                <div className="w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0" style={{ background: "rgba(0,200,150,0.2)" }}>
-                  <Icon size={16} style={{ color: "#00C896" }} />
-                </div>
-                <div>
-                  <p className="font-semibold text-sm">{title}</p>
-                  <p className="text-xs mt-0.5" style={{ color: "rgba(255,255,255,0.65)" }}>{desc}</p>
-                </div>
-              </div>
-            ))}
-          </div>
         </div>
 
+        </div>
       </div>
 
       {/* Right panel — form */}
-      <div className="flex-1 flex items-center justify-center p-6 lg:p-12">
-        <div className="w-full max-w-md">
+      <div className="flex-1 flex items-center justify-center p-6 lg:p-12 relative">
+        <Image
+          src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80"
+          alt="Background"
+          fill
+          className="absolute inset-0 object-cover opacity-20"
+          unoptimized
+        />
+        <div className="w-full max-w-md relative z-10">
 
-          {/* Mobile logo */}
-          <div className="flex items-center gap-2 mb-8 lg:hidden">
-            <div className="w-8 h-8 rounded-lg flex items-center justify-center" style={{ background: "#0B4F6C" }}>
-              <Shield size={18} color="white" />
-            </div>
-            <span className="font-bold text-lg" style={{ fontFamily: "Sora,sans-serif", color: "#0B4F6C" }}>BimaLink</span>
-          </div>
 
           {!submitted ? (
             <>
