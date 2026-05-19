@@ -51,13 +51,12 @@ export default function HomePage() {
 
             <div className="relative overflow-hidden rounded-[2rem] shadow-2xl">
               <Image
-                src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80"
+                src="/closeup-shot-boy-getting-checkup.jpg"
                 alt="Community members supporting each other through health insurance"
                 width={720}
                 height={620}
                 className="object-cover w-full h-full"
                 priority
-                unoptimized
               />
             </div>
           </div>
@@ -157,7 +156,7 @@ export default function HomePage() {
 
           <div className="mb-12 overflow-hidden rounded-3xl shadow-lg">
             <Image
-              src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80"
+              src="/patient_treatment.jpg"
               alt="Diverse group working together for community healthcare"
               width={1200}
               height={500}

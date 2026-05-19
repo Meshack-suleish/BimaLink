@@ -19,11 +19,10 @@ export default function DonateChoicePage() {
   return (
     <div className="min-h-screen flex items-center justify-center px-6 py-16 relative overflow-hidden">
       <Image
-        src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80"
+        src="/life-insurance-concept.jpg"
         alt="Donate background"
         fill
-        className="absolute inset-0 object-cover opacity-20"
-        unoptimized
+        className="absolute inset-0 object-cover opacity-50"
       />
       <div className="absolute inset-0 bg-gradient-to-br from-[#F4F7FA] via-transparent to-[#F4F7FA]" />
       <div className="max-w-4xl w-full grid gap-8 md:grid-cols-2 relative z-10">
